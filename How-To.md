@@ -8,7 +8,11 @@ You can disable shadows with:
 
     rayHandler.setShadows(false);
 
-This creates a new white point light.
+You can set the ambient light with
+    rayHandler.setAmbientLight(R, G, B, Alfa);
+    rayHandler.setBlurNum(3);
+
+This creates a new white point light. RAY_NUM being the number of ray lights (e.g.: 4 is a simple star)
 
     new PointLight(rayHandler, RAYS_NUM, new Color(1,1,1,1), lightDistance, x, y);
 
