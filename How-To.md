@@ -21,4 +21,6 @@ Remember to dispose():
 
     rayHandler.dispose();
 
-For more details, check out this [example](https://github.com/libgdx/box2dlights/blob/master/test/tests/Box2dLightTest.java).
+Examples of Box2d Lighting
+* Sample code and showcase available on [LibGDX.info](https://libgdx.info/box2d-light-pooled-particle-effects-and-particleemitter2d/)
+* For more details, check out this [example](https://github.com/libgdx/box2dlights/blob/master/test/tests/Box2dLightTest.java).
