@@ -6,6 +6,12 @@ For the correct viewport rendering, if not using default values, you should set 
 rayHandler.useCustomViewport(x, y, width, height);
 `
 
+For example if you use a viewport:
+
+`
+rayHandler.useCustomViewport(viewport.getScreenX(), viewport.getScreenY(), viewport.getScreenWidth(), viewport.getScreenHeight());
+`
+
 Where the x, y, width and height are the values of your custom viewport.
 For correct rendering after the window is resized or viewport sizes changed, you should call this method manually again. E.g. inside of `resize(width, height)` method.
 
