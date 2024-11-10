@@ -1,22 +1,22 @@
-Support for custom viewports, e.g. resolution independend viewports is available only since box2dlights 1.3, if you are using older version, please update to at least 1.3 to enable support.
+Support for custom viewports, e.g. resolution independent viewports, is only available since box2dlights 1.3, if you are using an older version, please update to at least 1.3 to enable support.
 
-For the correct viewport rendering, if not using default values, you should set it manually:
+For correct viewport rendering, if you are not using defaults, you should set them manually:
 
-`
+```java
 rayHandler.useCustomViewport(x, y, width, height);
-`
+```
 
-For example if you use a viewport:
+For example, if you are using a viewport:
 
-`
+```java
 rayHandler.useCustomViewport(viewport.getScreenX(), viewport.getScreenY(), viewport.getScreenWidth(), viewport.getScreenHeight());
-`
+```
 
-Where the x, y, width and height are the values of your custom viewport.
-For correct rendering after the window is resized or viewport sizes changed, you should call this method manually again. E.g. inside of `resize(width, height)` method.
+Where x, y, width and height are the values of your custom viewport.
+For correct rendering after resizing the window or changing the viewport size, you should manually call this method again. For example, within the `resize(width, height)` method.
 
-When no more needed, it could be reset back to default:
+When no longer needed, it can be reset to default:
 
-`
+```java
 rayHandler.useDefaultViewport();
-`
+```
